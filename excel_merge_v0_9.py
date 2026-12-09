@@ -1,4 +1,4 @@
-"""Excel Merge v0.9 - styled like the DarthElwer SQL utilities.
+"""Excel Merge v0.9
 Install: py -m pip install ttkbootstrap openpyxl pillow
 Run: py excel_merge_v0_9.py
 """
@@ -35,6 +35,8 @@ VENMO_URL = "https://venmo.com/darthelwer"
 
 EXTENSIONS = {".xlsx", ".xlsm", ".csv"}
 # High-contrast companion colors to the SQL tool's ttkbootstrap darkly theme.
+# Darkly was a little TOO dark for usability.
+# Someday i will teach my self a better GUI than TKinter :)
 WHITE = "#F2F2F2"
 WARNING = "#F3C46A"
 SUCCESS = "#69C88E"
